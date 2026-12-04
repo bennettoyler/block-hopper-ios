@@ -9,16 +9,16 @@ Block Hopper! is designed for quick, engaging play sessions with increasing diff
 *   **Procedural Level Progression:** Implemented algorithms to dynamically generate level layouts, ensuring a unique player experience during every run.
 *   **Integrated Systems:** Custom-built UI and audio managers to handle game states, menus, and sound effects.
 *   **Ad Monetization:** Successfully integrated mobile ad networks for revenue generation within the core game loop.
-*   **Mobile-First Controls:** Optimized touch inputs for seamless platforming mechanics on iOS devices.
+*   **Mobile Controls:** Optimized touch inputs for seamless platforming mechanics on iOS devices.
 
 ## App Store Page
 
 Find the game listing and screenshots here:
 https://apps.apple.com/in/app/block-hopper/id6444784717
 
-## Developer Retrospective (2022 vs. Today)
+## Looking Back (2022 vs. Today)
 
-I developed this game entirely from scratch between August and December of 2022. As my first major software project, the primary goal was to learn the complete lifecycle of a mobile application—from opening an empty Unity project to navigating the strict Apple App Store review process.
+I developed this game entirely from scratch between August and December of 2022. As my first major software project, the primary goal was to learn the complete lifecycle of a mobile application, from opening an empty Unity project to navigating the strict Apple App Store review process.
 
 Looking back at this codebase with the software engineering fundamentals I have developed since, there are several architectural changes I would make if I were building this today:
 
