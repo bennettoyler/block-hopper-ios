@@ -14,7 +14,7 @@ Block Hopper! is designed for quick, engaging play sessions with increasing diff
 ## App Store Page
 
 Find the game listing and screenshots here:
-https://apps.apple.com/in/app/block-hopper/id6444784717
+https://apps.apple.com/app/block-hopper/id6444784717
 
 ## Looking Back (2022 vs. Today)
 
